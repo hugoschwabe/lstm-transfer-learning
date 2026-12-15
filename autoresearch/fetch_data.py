@@ -7,7 +7,7 @@ to this repository: redistributing provider market data is restricted by their
 terms of service, so every user downloads it once with their own credentials.
 
 Usage:
-    python download_data.py
+    python -m autoresearch.fetch_data
 """
 
 from autoresearch import data as data_mod
@@ -32,7 +32,7 @@ def main() -> None:
     for ticker in universe:
         print(f"Fetching {ticker} ...")
         data_mod.get_data(ticker, START_DATE, END_DATE, API)
-    print("\nDone. Data cached under data/ — you can now run `python strategy.py`.")
+    print("\nDone. Data cached under data/ — you can now run `python -m autoresearch.strategy`.")
 
 
 if __name__ == "__main__":
