@@ -1,0 +1,26 @@
+# Secrets & local config
+.env
+
+# Virtual environments
+venv/
+.venv/
+
+# OS / editor cruft
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Market data cache — fetched with `python download_data.py`.
+# Raw provider data is NOT redistributed in this repository.
+data/
+
+# Experiment outputs (regenerated at runtime)
+results/*.png
+results/*.csv
+results/history/
+results/models/
+results/models**
+results/logs/
+results/logs**

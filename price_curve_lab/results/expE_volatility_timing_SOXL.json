@@ -1,0 +1,34 @@
+{
+ "cell": "F3_W240_knob256.0 O8b rv h=5",
+ "family": "F3",
+ "W": 240,
+ "knob": 256.0,
+ "op": "O8b",
+ "h": 5,
+ "eval": {
+  "ann_ret": -0.8564579198859136,
+  "sharpe": -3.6386897527718762,
+  "daily_sharpe": -3.5397850878220907,
+  "psr": 8.187266424774856e-72,
+  "turnover_day": 9.742819825390585
+ },
+ "cost_1_5x": {
+  "ann_ret": -1.1633693963552312,
+  "sharpe": -4.938851905266911,
+  "daily_sharpe": -4.833445739309234,
+  "psr": 2.051873771452819e-23,
+  "turnover_day": 9.742819825390585
+ },
+ "baseline_vt_hold": {
+  "ann_ret": -0.4651666953597586,
+  "sharpe": -2.2367124142455297,
+  "daily_sharpe": -2.168783709109959,
+  "psr": 2.0548512365062134e-86,
+  "turnover_day": 5.540073977155688
+ },
+ "mean_scale": 0.3943487306519726,
+ "gate_c_pass": false,
+ "gate_d_pass": null,
+ "holdout": null,
+ "interpretation": "Gate C-E failed on the training portion; the holdout was not touched."
+}

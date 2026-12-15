@@ -1,0 +1,26 @@
+services:
+  autoresearch:
+    build: .
+    container_name: autoresearch-runner
+    volumes:
+      # Cached market data (persistent, read-only safe)
+      - ./data:/app/data
+      # Results registry, logs, models (persistent, writable)
+      - ./results:/app/results
+      # strategy.py is the ONLY file the agent modifies
+      - ./strategy.py:/app/strategy.py
+      # knowledge_base.md written by researcher.py between iterations
+      - ./results/knowledge_base.md:/app/results/knowledge_base.md
+    environment:
+      - MAX_RUNTIME=${MAX_RUNTIME:-14400}
+      - TIINGO_API_KEY=${TIINGO_API_KEY}
+      - ALPACA_API_KEY=${ALPACA_API_KEY}
+      - ALPACA_SECRET_KEY=${ALPACA_SECRET_KEY}
+      - LLM_BASE_URL=${LLM_BASE_URL:-http://localhost:1234/v1}
+      - LLM_MODEL=${LLM_MODEL:-qwen2.5-7b-instruct}
+      - EVAL_TIMEOUT=${EVAL_TIMEOUT:-14400}
+      - MAX_RUNTIME=${MAX_RUNTIME:-18000}
+    env_file:
+      - .env
+    network_mode: host
+    restart: unless-stopped

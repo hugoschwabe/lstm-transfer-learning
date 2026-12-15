@@ -1,0 +1,29 @@
+{
+ "seed": 20261127,
+ "cells": {
+  "F3_W240_knob256|O8b|rv": {
+   "family": "F3",
+   "W": 240,
+   "knob": 256.0,
+   "op": "O8b",
+   "target": "rv",
+   "real_gain": {
+    "5": 0.7796012502053795,
+    "10": 0.7807189914819601,
+    "30": 0.8016630445911054,
+    "60": 0.7812527623118872
+   },
+   "best_surrogate_gain": {
+    "5": 0.028657142650436396,
+    "10": 0.020168575939355726,
+    "30": 0.03055131205998729,
+    "60": 0.03380317912497122
+   },
+   "wins": 4,
+   "n_h": 4,
+   "survives": true
+  }
+ },
+ "gate_c_survives": true,
+ "interpretation": "Gate-B gain survives surrogates on this asset."
+}

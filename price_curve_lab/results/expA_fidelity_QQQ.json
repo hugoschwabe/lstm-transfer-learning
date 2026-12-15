@@ -1,0 +1,2096 @@
+{
+ "seed": 20261127,
+ "combos": {
+  "F1_W60_knob0.05": {
+   "family": "F1",
+   "W": 60,
+   "knob": 0.05,
+   "knob_effective": 0.05,
+   "knob_clipped": false,
+   "retention": 0.4980526517873934,
+   "max_dev": 0.0014437118711543235,
+   "resid_acf1": 0.7873589624978555,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W60_knob0.1": {
+   "family": "F1",
+   "W": 60,
+   "knob": 0.1,
+   "knob_effective": 0.1,
+   "knob_clipped": false,
+   "retention": 0.7010450306755419,
+   "max_dev": 0.0011549166875346659,
+   "resid_acf1": 0.673993335409633,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W60_knob0.25": {
+   "family": "F1",
+   "W": 60,
+   "knob": 0.25,
+   "knob_effective": 0.25,
+   "knob_clipped": false,
+   "retention": 0.8748426050256025,
+   "max_dev": 0.0008187796187826696,
+   "resid_acf1": 0.37512730217232954,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W60_knob0.5": {
+   "family": "F1",
+   "W": 60,
+   "knob": 0.5,
+   "knob_effective": 0.5,
+   "knob_clipped": false,
+   "retention": 0.9460723618639929,
+   "max_dev": 0.0005915925641393062,
+   "resid_acf1": -0.015456649849337945,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W60_knob1.0": {
+   "family": "F1",
+   "W": 60,
+   "knob": 1.0,
+   "knob_effective": 1.0,
+   "knob_clipped": false,
+   "retention": 1.0,
+   "max_dev": 0.0,
+   "resid_acf1": NaN,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 2.3770966079136106e-19,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.03784773717070353,
+     "S": 0.8611729196761012,
+     "S_pointwise": 0.9195734200762851,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 3.6034458693719356,
+     "S": 1.2111460407568688,
+     "S_pointwise": 1.8465635083343503,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 216.20675216231612,
+     "S": 1.3725624462537678,
+     "S_pointwise": 1.9626864542673261,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 4.489627799029494,
+     "S": 1.044966461948183,
+     "S_pointwise": 1.6211488586016278,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.009836173979984921,
+     "S": 0.04488516346841656,
+     "S_pointwise": 0.017660382803024517,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.034848190117563675,
+     "S": 0.038150316568070164,
+     "S_pointwise": 0.01740880350211499,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 600,
+     "scale": 1.7269111795984826,
+     "S": 0.8271029513315383,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.6797015627099893,
+     "S": 0.51125026432498,
+     "S_pointwise": 0.4713191701956462,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.732253183693809,
+     "S": 1.0822872725029926,
+     "S_pointwise": 1.3381810157314802,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 4.4752031207433206e-07,
+     "S": 0.7422162079413023,
+     "S_pointwise": 0.9896832353701999,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 3.591843692116937e-19,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 80,
+     "scale": 7.763119575384342,
+     "S": 0.6571858600302295,
+     "S_pointwise": 0.8731715249372376,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 1.0822872725029926,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F1_W240_knob0.05": {
+   "family": "F1",
+   "W": 240,
+   "knob": 0.05,
+   "knob_effective": 0.05,
+   "knob_clipped": false,
+   "retention": 0.8060507372759133,
+   "max_dev": 0.002016515612308638,
+   "resid_acf1": 0.8488866428640333,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W240_knob0.1": {
+   "family": "F1",
+   "W": 240,
+   "knob": 0.1,
+   "knob_effective": 0.1,
+   "knob_clipped": false,
+   "retention": 0.8987848521094773,
+   "max_dev": 0.0016800621986762646,
+   "resid_acf1": 0.7270342024436842,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W240_knob0.25": {
+   "family": "F1",
+   "W": 240,
+   "knob": 0.25,
+   "knob_effective": 0.25,
+   "knob_clipped": false,
+   "retention": 0.9615288429351108,
+   "max_dev": 0.0010958195739509088,
+   "resid_acf1": 0.4008571154682918,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F1_W240_knob0.5": {
+   "family": "F1",
+   "W": 240,
+   "knob": 0.5,
+   "knob_effective": 0.5,
+   "knob_clipped": false,
+   "retention": 0.9840470956353241,
+   "max_dev": 0.0008383824538712222,
+   "resid_acf1": -0.004034957136221637,
+   "edge_S": {
+    "O1": {
+     "n": 240,
+     "scale": 2.451455330416364e-19,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 240,
+     "scale": 0.1765931980769416,
+     "S": 0.5605354675221828,
+     "S_pointwise": 0.8402908079747855,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 240,
+     "scale": 39.916307651844164,
+     "S": 0.6351053234510378,
+     "S_pointwise": 0.9980478701573572,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 240,
+     "scale": 9579.9138364426,
+     "S": 0.6194215158702115,
+     "S_pointwise": 0.9790608139781587,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 240,
+     "scale": 3.0978811304192035,
+     "S": 0.7413461125122418,
+     "S_pointwise": 1.1035570362057872,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 240,
+     "scale": 0.03145651850713727,
+     "S": 0.016076274897731873,
+     "S_pointwise": 0.006481267972587959,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 240,
+     "scale": 0.03190532134478234,
+     "S": 0.014178937703142309,
+     "S_pointwise": 0.005386302631140167,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 240,
+     "scale": 1.7571283390805579,
+     "S": 0.8512942965316064,
+     "S_pointwise": 0.5,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 240,
+     "scale": 0.6502948054852457,
+     "S": 0.4418262840657572,
+     "S_pointwise": 0.428189669098643,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 240,
+     "scale": 0.7517280218090495,
+     "S": 0.8233759701107907,
+     "S_pointwise": 0.8160871268032794,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 240,
+     "scale": 4.0263398473992886e-07,
+     "S": 0.7426206632479533,
+     "S_pointwise": 0.8530417096598011,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 240,
+     "scale": 3.0686990428324177e-19,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 17,
+     "scale": 3.198969182881928,
+     "S": 0.9250324948388379,
+     "S_pointwise": 0.5762937963924784,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.9250324948388379,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F1_W240_knob1.0": {
+   "family": "F1",
+   "W": 240,
+   "knob": 1.0,
+   "knob_effective": 1.0,
+   "knob_clipped": false,
+   "retention": 1.0,
+   "max_dev": 0.0,
+   "resid_acf1": NaN,
+   "edge_S": {
+    "O1": {
+     "n": 240,
+     "scale": 3.081603493645659e-19,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 240,
+     "scale": 0.18593446154260362,
+     "S": 0.724615533148407,
+     "S_pointwise": 0.8779239976582459,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 240,
+     "scale": 62.50529021521223,
+     "S": 1.1001587981642522,
+     "S_pointwise": 1.6795406713442596,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 240,
+     "scale": 15001.26965165093,
+     "S": 1.2427634280354105,
+     "S_pointwise": 1.8310205299487659,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 240,
+     "scale": 4.863609767849197,
+     "S": 0.9519787088921954,
+     "S_pointwise": 1.5161036096181284,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 240,
+     "scale": 0.039920542039813524,
+     "S": 0.011163042712114565,
+     "S_pointwise": 0.004450989622532509,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 240,
+     "scale": 0.1454569553993674,
+     "S": 0.009192883147013997,
+     "S_pointwise": 0.0040350252893106104,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 240,
+     "scale": 1.558489297008128,
+     "S": 0.9357352252164537,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 240,
+     "scale": 0.6689164208582267,
+     "S": 0.48024179242654125,
+     "S_pointwise": 0.4430075248290721,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 240,
+     "scale": 0.7410549694760705,
+     "S": 0.9631036255081693,
+     "S_pointwise": 1.135856465971965,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 240,
+     "scale": 4.175712660623472e-07,
+     "S": 0.7283527294785491,
+     "S_pointwise": 0.8778500525419255,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 240,
+     "scale": 3.8934114483663967e-19,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 50,
+     "scale": 5.591060049474313,
+     "S": 0.4906523196077898,
+     "S_pointwise": 0.8559754196671107,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.9631036255081693,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F2_W60_knob4": {
+   "family": "F2",
+   "W": 60,
+   "knob": 4,
+   "knob_effective": 4.0,
+   "knob_clipped": false,
+   "retention": 0.819152462039006,
+   "max_dev": 0.0010233896385828242,
+   "resid_acf1": 0.45663670662971517,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F2_W60_knob8": {
+   "family": "F2",
+   "W": 60,
+   "knob": 8,
+   "knob_effective": 8.0,
+   "knob_clipped": false,
+   "retention": 0.9060165601102425,
+   "max_dev": 0.0007483074448905501,
+   "resid_acf1": 0.04238648675298443,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F2_W60_knob16": {
+   "family": "F2",
+   "W": 60,
+   "knob": 16,
+   "knob_effective": 16.0,
+   "knob_clipped": false,
+   "retention": 0.9600530566678888,
+   "max_dev": 0.0004517506550043535,
+   "resid_acf1": -0.6090751021504661,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F2_W60_knob32": {
+   "family": "F2",
+   "W": 60,
+   "knob": 32,
+   "knob_effective": 30.0,
+   "knob_clipped": true,
+   "retention": 0.9988369953500194,
+   "max_dev": 1.8392458158103425e-05,
+   "resid_acf1": -1.0,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 3.855679612066917e-05,
+     "S": 24.086451883315362,
+     "S_pointwise": 4.10905840196685,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.10580447821205638,
+     "S": 0.732425256818795,
+     "S_pointwise": 1.0078540172290786,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 16.874440055980138,
+     "S": 0.8409039431949917,
+     "S_pointwise": 1.108819413964158,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 984.116702505877,
+     "S": 1.0609069554618942,
+     "S_pointwise": 1.3274636547048857,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 0.0022140586889138306,
+     "S": 0.16687335105212028,
+     "S_pointwise": 0.2581346002212219,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.014772988172730187,
+     "S": 0.09352201852868793,
+     "S_pointwise": 0.041080344556525,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.037189743335546234,
+     "S": 0.15506853955015634,
+     "S_pointwise": 0.06076931213084857,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 660,
+     "scale": 0.6525784135708028,
+     "S": 0.6501018351511795,
+     "S_pointwise": 0.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.7305613835639385,
+     "S": 0.3878228955960484,
+     "S_pointwise": 0.16141694384175137,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.6819413111015068,
+     "S": 0.33877731846695985,
+     "S_pointwise": 0.18008402037570215,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 1.972208607427041e-06,
+     "S": 0.4912444880655678,
+     "S_pointwise": 0.7513008341153652,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 2.4429557092475808e-05,
+     "S": 10.35846793440092,
+     "S_pointwise": 9.532122296237656,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 51,
+     "scale": 5.402563906039471,
+     "S": 0.7415019523419187,
+     "S_pointwise": 0.9802857236455776,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 10.35846793440092,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6"
+   ],
+   "gate_a": true
+  },
+  "F2_W60_knob64": {
+   "family": "F2",
+   "W": 60,
+   "knob": 64,
+   "knob_effective": 30.0,
+   "knob_clipped": true,
+   "retention": 0.9988369953500194,
+   "max_dev": 1.8392458158103425e-05,
+   "resid_acf1": -1.0,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 3.855679612066917e-05,
+     "S": 24.086451883315362,
+     "S_pointwise": 4.10905840196685,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.10580447821205638,
+     "S": 0.732425256818795,
+     "S_pointwise": 1.0078540172290786,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 16.874440055980138,
+     "S": 0.8409039431949917,
+     "S_pointwise": 1.108819413964158,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 984.116702505877,
+     "S": 1.0609069554618942,
+     "S_pointwise": 1.3274636547048857,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 0.0022140586889138306,
+     "S": 0.16687335105212028,
+     "S_pointwise": 0.2581346002212219,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.014772988172730187,
+     "S": 0.09352201852868793,
+     "S_pointwise": 0.041080344556525,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.037189743335546234,
+     "S": 0.15506853955015634,
+     "S_pointwise": 0.06076931213084857,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 660,
+     "scale": 0.6525784135708028,
+     "S": 0.6501018351511795,
+     "S_pointwise": 0.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.7305613835639385,
+     "S": 0.3878228955960484,
+     "S_pointwise": 0.16141694384175137,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.6819413111015068,
+     "S": 0.33877731846695985,
+     "S_pointwise": 0.18008402037570215,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 1.972208607427041e-06,
+     "S": 0.4912444880655678,
+     "S_pointwise": 0.7513008341153652,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 2.4429557092475808e-05,
+     "S": 10.35846793440092,
+     "S_pointwise": 9.532122296237656,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 51,
+     "scale": 5.402563906039471,
+     "S": 0.7415019523419187,
+     "S_pointwise": 0.9802857236455776,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 10.35846793440092,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6"
+   ],
+   "gate_a": true
+  },
+  "F2_W240_knob4": {
+   "family": "F2",
+   "W": 240,
+   "knob": 4,
+   "knob_effective": 4.0,
+   "knob_clipped": false,
+   "retention": 0.8023740099424294,
+   "max_dev": 0.0024266327212547813,
+   "resid_acf1": 0.8449269814421084,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F2_W240_knob8": {
+   "family": "F2",
+   "W": 240,
+   "knob": 8,
+   "knob_effective": 8.0,
+   "knob_clipped": false,
+   "retention": 0.8918170196861502,
+   "max_dev": 0.001855910804008289,
+   "resid_acf1": 0.7223160337534701,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F2_W240_knob16": {
+   "family": "F2",
+   "W": 240,
+   "knob": 16,
+   "knob_effective": 16.0,
+   "knob_clipped": false,
+   "retention": 0.944270386846748,
+   "max_dev": 0.0014856343921047428,
+   "resid_acf1": 0.48860400972739043,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F2_W240_knob32": {
+   "family": "F2",
+   "W": 240,
+   "knob": 32,
+   "knob_effective": 32.0,
+   "knob_clipped": false,
+   "retention": 0.973236727816061,
+   "max_dev": 0.0010974930414921478,
+   "resid_acf1": 0.0436888041502072,
+   "edge_S": {
+    "O1": {
+     "n": 240,
+     "scale": 0.0018035023524666583,
+     "S": 0.6547282746097323,
+     "S_pointwise": 0.846087770494341,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 240,
+     "scale": 0.31586161990320655,
+     "S": 0.1948174906359598,
+     "S_pointwise": 0.2664994707297337,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 240,
+     "scale": 10.801293732703844,
+     "S": 1.4218855015146716,
+     "S_pointwise": 1.6800169181210052,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 240,
+     "scale": 4733.349711899941,
+     "S": 0.318008765590994,
+     "S_pointwise": 0.44020572411768577,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 240,
+     "scale": 0.00464778570521981,
+     "S": 0.05059706723346581,
+     "S_pointwise": 0.06860241568810929,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 240,
+     "scale": 0.02455527351118576,
+     "S": 0.022725851413647028,
+     "S_pointwise": 0.010121838888242283,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 240,
+     "scale": 0.012634870877540087,
+     "S": 0.054301287039503564,
+     "S_pointwise": 0.025096657400491447,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 300,
+     "scale": 2.5516530589665463,
+     "S": 0.34226178604666774,
+     "S_pointwise": 0.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 240,
+     "scale": 0.45028054837502657,
+     "S": 0.3326799025672209,
+     "S_pointwise": 0.21947035101740434,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 240,
+     "scale": 0.8927471940538731,
+     "S": 0.10454659235237278,
+     "S_pointwise": 0.015553231620897438,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 240,
+     "scale": 1.4030942082714344e-06,
+     "S": 0.19881249958336722,
+     "S_pointwise": 0.14549480973875084,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 240,
+     "scale": 0.0017649352670153445,
+     "S": 0.3325588751690649,
+     "S_pointwise": 0.4523100401385189,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 26,
+     "scale": 9.605819911121824,
+     "S": 0.6355343373477138,
+     "S_pointwise": 0.8623118370425522,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.6355343373477138,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F2_W240_knob64": {
+   "family": "F2",
+   "W": 240,
+   "knob": 64,
+   "knob_effective": 64.0,
+   "knob_clipped": false,
+   "retention": 0.9887649560957139,
+   "max_dev": 0.0006909264600313996,
+   "resid_acf1": -0.5978445620336219,
+   "edge_S": {
+    "O1": {
+     "n": 240,
+     "scale": 0.0012036891589656548,
+     "S": 1.389366217327197,
+     "S_pointwise": 1.8015188600921688,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 240,
+     "scale": 0.5676456760869968,
+     "S": 0.5065113553888253,
+     "S_pointwise": 0.7904046001975271,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 240,
+     "scale": 69.49683990269446,
+     "S": 1.071626716085685,
+     "S_pointwise": 1.4200469016124324,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 240,
+     "scale": 27965.55238458243,
+     "S": 0.8855185330349078,
+     "S_pointwise": 1.4544886845552323,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 240,
+     "scale": 0.004673686644780794,
+     "S": 0.06753722488095457,
+     "S_pointwise": 0.09318229874616946,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 240,
+     "scale": 0.03395660323961667,
+     "S": 0.024677180598153582,
+     "S_pointwise": 0.01130049995775826,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 240,
+     "scale": 0.03461063493835236,
+     "S": 0.054283795018537064,
+     "S_pointwise": 0.0235916979675781,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 300,
+     "scale": 1.148216007552586,
+     "S": 0.42674897125361577,
+     "S_pointwise": 0.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 240,
+     "scale": 0.5096406473678848,
+     "S": 0.3711813891713362,
+     "S_pointwise": 0.2075630992627469,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 240,
+     "scale": 0.8598159471208594,
+     "S": 0.11836773198952198,
+     "S_pointwise": 0.04838187729390232,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 240,
+     "scale": 2.7293300621653915e-06,
+     "S": 0.3419606417641923,
+     "S_pointwise": 0.4521438671887903,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 240,
+     "scale": 0.001157630362509584,
+     "S": 0.5327567830489476,
+     "S_pointwise": 0.9017419295654998,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 13,
+     "scale": 3.5734090974295967,
+     "S": 0.7498557986427343,
+     "S_pointwise": 0.6670313833726094,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.7498557986427343,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F3_W60_knob16": {
+   "family": "F3",
+   "W": 60,
+   "knob": 16,
+   "knob_effective": 16.0,
+   "knob_clipped": false,
+   "retention": 0.9478223418812299,
+   "max_dev": 0.000435641225483666,
+   "resid_acf1": -0.0060581540054823555,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F3_W60_knob32": {
+   "family": "F3",
+   "W": 60,
+   "knob": 32,
+   "knob_effective": 32.0,
+   "knob_clipped": false,
+   "retention": 0.9900678234015156,
+   "max_dev": 0.0001932223025389269,
+   "resid_acf1": -0.2507771948790164,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 7.589371843421449e-05,
+     "S": 6.569406791659558,
+     "S_pointwise": 7.150264288031158,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.031280929194604484,
+     "S": 0.8843357506682048,
+     "S_pointwise": 1.01972389210206,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 2.150058921606704,
+     "S": 0.6149654670705248,
+     "S_pointwise": 1.1435504164971566,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 192.08973724706826,
+     "S": 0.6205382495653828,
+     "S_pointwise": 1.012800869267159,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 0.2812084569039499,
+     "S": 0.637700421077886,
+     "S_pointwise": 1.16972922334849,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.009590106303172256,
+     "S": 0.0453319199494555,
+     "S_pointwise": 0.01924321081411879,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.013248126858151727,
+     "S": 0.05347924538722643,
+     "S_pointwise": 0.0248292573545529,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 660,
+     "scale": 1.8177171123305014,
+     "S": 0.7776987706431038,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.6372301481141154,
+     "S": 0.8341009530567324,
+     "S_pointwise": 0.9501279009621948,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.7694973974998147,
+     "S": 1.0266620921764855,
+     "S_pointwise": 1.0770693434148984,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 3.2641410589038e-07,
+     "S": 0.8095649979127433,
+     "S_pointwise": 0.8480069296873907,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 3.518764567617537e-05,
+     "S": 7.382556963559497,
+     "S_pointwise": 9.40110656465044,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 48,
+     "scale": 10.383853164580808,
+     "S": 0.5354252329210742,
+     "S_pointwise": 0.900734498051337,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 7.382556963559497,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F3_W60_knob64": {
+   "family": "F3",
+   "W": 60,
+   "knob": 64,
+   "knob_effective": 61.0,
+   "knob_clipped": true,
+   "retention": 1.0,
+   "max_dev": 1.734723475976807e-18,
+   "resid_acf1": 0.5586075507202993,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 1.0851617340715226e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.03072890014491868,
+     "S": 0.7761505229371916,
+     "S_pointwise": 0.033333333333375986,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 1.9814863701545768,
+     "S": 0.4938966856394307,
+     "S_pointwise": 0.06777777777783664,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 190.29191073540076,
+     "S": 0.5540442393300984,
+     "S_pointwise": 0.10337037037038975,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 0.2595037936702865,
+     "S": 0.5097266346129761,
+     "S_pointwise": 0.025892417016685564,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.010528428706677768,
+     "S": 0.04149325771989214,
+     "S_pointwise": 0.02102435094670896,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.015194684624609094,
+     "S": 0.037968340319392044,
+     "S_pointwise": 0.019385160163221636,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 660,
+     "scale": 1.2956662949394249,
+     "S": 0.8419676387121678,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.629384319330956,
+     "S": 0.9362435673941576,
+     "S_pointwise": 1.1033242879374314,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.7766050836728635,
+     "S": 1.0466716782545735,
+     "S_pointwise": 1.215937004915002,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 3.9367926371543774e-07,
+     "S": 0.6400746660554386,
+     "S_pointwise": 0.7485854554947785,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 1.1222593038435209e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 74,
+     "scale": 10.524112873663785,
+     "S": 0.08496965026102139,
+     "S_pointwise": 9.267140822763668e-15,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 1.0466716782545735,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7",
+    "O8b"
+   ],
+   "gate_a": true
+  },
+  "F3_W60_knob128": {
+   "family": "F3",
+   "W": 60,
+   "knob": 128,
+   "knob_effective": 61.0,
+   "knob_clipped": true,
+   "retention": 1.0,
+   "max_dev": 1.734723475976807e-18,
+   "resid_acf1": 0.5586075507202993,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 1.0851617340715226e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.03072890014491868,
+     "S": 0.7761505229371916,
+     "S_pointwise": 0.033333333333375986,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 1.9814863701545768,
+     "S": 0.4938966856394307,
+     "S_pointwise": 0.06777777777783664,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 190.29191073540076,
+     "S": 0.5540442393300984,
+     "S_pointwise": 0.10337037037038975,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 0.2595037936702865,
+     "S": 0.5097266346129761,
+     "S_pointwise": 0.025892417016685564,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.010528428706677768,
+     "S": 0.04149325771989214,
+     "S_pointwise": 0.02102435094670896,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.015194684624609094,
+     "S": 0.037968340319392044,
+     "S_pointwise": 0.019385160163221636,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 660,
+     "scale": 1.2956662949394249,
+     "S": 0.8419676387121678,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.629384319330956,
+     "S": 0.9362435673941576,
+     "S_pointwise": 1.1033242879374314,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.7766050836728635,
+     "S": 1.0466716782545735,
+     "S_pointwise": 1.215937004915002,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 3.9367926371543774e-07,
+     "S": 0.6400746660554386,
+     "S_pointwise": 0.7485854554947785,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 1.1222593038435209e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 74,
+     "scale": 10.524112873663785,
+     "S": 0.08496965026102139,
+     "S_pointwise": 9.267140822763668e-15,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 1.0466716782545735,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7",
+    "O8b"
+   ],
+   "gate_a": true
+  },
+  "F3_W60_knob256": {
+   "family": "F3",
+   "W": 60,
+   "knob": 256,
+   "knob_effective": 61.0,
+   "knob_clipped": true,
+   "retention": 1.0,
+   "max_dev": 1.734723475976807e-18,
+   "resid_acf1": 0.5586075507202993,
+   "edge_S": {
+    "O1": {
+     "n": 600,
+     "scale": 1.0851617340715226e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 600,
+     "scale": 0.03072890014491868,
+     "S": 0.7761505229371916,
+     "S_pointwise": 0.033333333333375986,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 600,
+     "scale": 1.9814863701545768,
+     "S": 0.4938966856394307,
+     "S_pointwise": 0.06777777777783664,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 600,
+     "scale": 190.29191073540076,
+     "S": 0.5540442393300984,
+     "S_pointwise": 0.10337037037038975,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 600,
+     "scale": 0.2595037936702865,
+     "S": 0.5097266346129761,
+     "S_pointwise": 0.025892417016685564,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 600,
+     "scale": 0.010528428706677768,
+     "S": 0.04149325771989214,
+     "S_pointwise": 0.02102435094670896,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 600,
+     "scale": 0.015194684624609094,
+     "S": 0.037968340319392044,
+     "S_pointwise": 0.019385160163221636,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 660,
+     "scale": 1.2956662949394249,
+     "S": 0.8419676387121678,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 600,
+     "scale": 0.629384319330956,
+     "S": 0.9362435673941576,
+     "S_pointwise": 1.1033242879374314,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 600,
+     "scale": 0.7766050836728635,
+     "S": 1.0466716782545735,
+     "S_pointwise": 1.215937004915002,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 600,
+     "scale": 3.9367926371543774e-07,
+     "S": 0.6400746660554386,
+     "S_pointwise": 0.7485854554947785,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 600,
+     "scale": 1.1222593038435209e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 74,
+     "scale": 10.524112873663785,
+     "S": 0.08496965026102139,
+     "S_pointwise": 9.267140822763668e-15,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 1.0466716782545735,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7",
+    "O8b"
+   ],
+   "gate_a": true
+  },
+  "F3_W240_knob16": {
+   "family": "F3",
+   "W": 240,
+   "knob": 16,
+   "knob_effective": 16.0,
+   "knob_clipped": false,
+   "retention": 0.9301173065261087,
+   "max_dev": 0.0013090596293483818,
+   "resid_acf1": 0.5986151389066288,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F3_W240_knob32": {
+   "family": "F3",
+   "W": 240,
+   "knob": 32,
+   "knob_effective": 32.0,
+   "knob_clipped": false,
+   "retention": 0.9693804293525203,
+   "max_dev": 0.0007446589436797687,
+   "resid_acf1": 0.29847897501817156,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F3_W240_knob64": {
+   "family": "F3",
+   "W": 240,
+   "knob": 64,
+   "knob_effective": 64.0,
+   "knob_clipped": false,
+   "retention": 0.988460605526209,
+   "max_dev": 0.000415356786276069,
+   "resid_acf1": -0.01969090836365969,
+   "edge_S": {
+    "O1": {
+     "n": 300,
+     "scale": 0.002063327209367847,
+     "S": 0.22571834182513134,
+     "S_pointwise": 1.9450626430635807,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 300,
+     "scale": 0.1389213500873839,
+     "S": 0.7522962801609654,
+     "S_pointwise": 1.206500981656967,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 300,
+     "scale": 34.05454314476345,
+     "S": 0.6596406226022339,
+     "S_pointwise": 1.1981674589716045,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 300,
+     "scale": 9941.125488435675,
+     "S": 0.7254095390036084,
+     "S_pointwise": 1.0660463006679513,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 300,
+     "scale": 0.2814296644602114,
+     "S": 0.669822684926369,
+     "S_pointwise": 1.0759352481400934,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 300,
+     "scale": 0.029004048933179708,
+     "S": 0.019263962345930103,
+     "S_pointwise": 0.009966518674711133,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 300,
+     "scale": 0.034487767958303314,
+     "S": 0.031532621174159586,
+     "S_pointwise": 0.014377234153774681,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 300,
+     "scale": 1.9402634414486661,
+     "S": 0.9174011951031722,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 300,
+     "scale": 0.6651889106007197,
+     "S": 0.7268577752688723,
+     "S_pointwise": 0.9653082095381493,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 300,
+     "scale": 0.745701349747562,
+     "S": 0.9496646503336124,
+     "S_pointwise": 0.9788104613383708,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 300,
+     "scale": 3.216382052187152e-07,
+     "S": 0.7863085257867366,
+     "S_pointwise": 0.9970189477586049,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 300,
+     "scale": 0.002065536612347082,
+     "S": 0.12321790245317761,
+     "S_pointwise": 1.779502541032088,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 8,
+     "scale": 6.8303102853921,
+     "S": 0.3124493062739124,
+     "S_pointwise": 0.8100682209615326,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.9496646503336124,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F3_W240_knob128": {
+   "family": "F3",
+   "W": 240,
+   "knob": 128,
+   "knob_effective": 128.0,
+   "knob_clipped": false,
+   "retention": 0.9978707868270406,
+   "max_dev": 0.00018526746047972328,
+   "resid_acf1": -0.22710461828078726,
+   "edge_S": {
+    "O1": {
+     "n": 300,
+     "scale": 0.00206077421719838,
+     "S": 0.2069831017233314,
+     "S_pointwise": 3.6761836201445464,
+     "degenerate": false
+    },
+    "O2": {
+     "n": 300,
+     "scale": 0.1398397358273391,
+     "S": 0.719497734468416,
+     "S_pointwise": 1.2796464925085755,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 300,
+     "scale": 35.26325957044668,
+     "S": 0.5800561542271516,
+     "S_pointwise": 1.1947809779888854,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 300,
+     "scale": 11948.331180921796,
+     "S": 0.6344731351036792,
+     "S_pointwise": 1.084499286219752,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 300,
+     "scale": 0.29065714566490297,
+     "S": 0.5905749288375146,
+     "S_pointwise": 1.1670439272901842,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 300,
+     "scale": 0.03770967989570422,
+     "S": 0.010778571831716337,
+     "S_pointwise": 0.00446187134024123,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 300,
+     "scale": 0.05393925389007828,
+     "S": 0.012619646519418288,
+     "S_pointwise": 0.005536362579748636,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 300,
+     "scale": 1.5076692829220426,
+     "S": 0.9330074457313207,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 300,
+     "scale": 0.6832286155361129,
+     "S": 0.8593125133447228,
+     "S_pointwise": 1.0348942375670123,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 300,
+     "scale": 0.7287946783387128,
+     "S": 0.9279489822507918,
+     "S_pointwise": 1.1421157001514926,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 300,
+     "scale": 3.294636966809705e-07,
+     "S": 0.675578892667964,
+     "S_pointwise": 1.014934441813264,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 300,
+     "scale": 0.0020599490433852166,
+     "S": 0.1184875144379037,
+     "S_pointwise": 10.936374163288171,
+     "degenerate": false
+    },
+    "O8b": {
+     "n": 16,
+     "scale": 8.524296665059891,
+     "S": 0.6550628395858478,
+     "S_pointwise": 0.7661144768596939,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.9330074457313207,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope",
+    "O11_resid"
+   ],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [
+    "O6",
+    "O7"
+   ],
+   "gate_a": true
+  },
+  "F3_W240_knob256": {
+   "family": "F3",
+   "W": 240,
+   "knob": 256,
+   "knob_effective": 241.0,
+   "knob_clipped": true,
+   "retention": 1.0,
+   "max_dev": 3.469446951953614e-18,
+   "resid_acf1": 0.7750452972799359,
+   "edge_S": {
+    "O1": {
+     "n": 240,
+     "scale": 1.4068336567670963e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O2": {
+     "n": 240,
+     "scale": 0.15106719570660965,
+     "S": 0.6173407432767338,
+     "S_pointwise": 0.026116680504123017,
+     "degenerate": false
+    },
+    "O3": {
+     "n": 240,
+     "scale": 35.51093871235631,
+     "S": 0.4334669482057261,
+     "S_pointwise": 0.07116378772929512,
+     "degenerate": false
+    },
+    "O4": {
+     "n": 240,
+     "scale": 12277.656918155066,
+     "S": 0.5411668008607419,
+     "S_pointwise": 0.02520891203705964,
+     "degenerate": false
+    },
+    "O5": {
+     "n": 240,
+     "scale": 0.29391075596795635,
+     "S": 0.44698381721311636,
+     "S_pointwise": 0.05952459438168733,
+     "degenerate": false
+    },
+    "O6": {
+     "n": 240,
+     "scale": 0.04265893668545103,
+     "S": 0.010170665487873768,
+     "S_pointwise": 0.0048385559782400615,
+     "degenerate": false
+    },
+    "O7": {
+     "n": 240,
+     "scale": 0.062433650069927626,
+     "S": 0.009094510993194034,
+     "S_pointwise": 0.004380166888393769,
+     "degenerate": false
+    },
+    "O8a": {
+     "n": 300,
+     "scale": 1.3063945294843617,
+     "S": 0.7654655446197431,
+     "S_pointwise": 1.0,
+     "degenerate": false
+    },
+    "O10_sin": {
+     "n": 240,
+     "scale": 0.6052461802723209,
+     "S": 0.9219939724641262,
+     "S_pointwise": 1.1317787149664063,
+     "degenerate": false
+    },
+    "O10_cos": {
+     "n": 240,
+     "scale": 0.7959905075236331,
+     "S": 0.9822061642809301,
+     "S_pointwise": 0.9365487991142163,
+     "degenerate": false
+    },
+    "O11_slope": {
+     "n": 240,
+     "scale": 3.61869921246845e-07,
+     "S": 0.6154831199536843,
+     "S_pointwise": 0.5867676140663272,
+     "degenerate": false
+    },
+    "O11_resid": {
+     "n": 240,
+     "scale": 1.5157212498630575e-18,
+     "S": NaN,
+     "S_pointwise": NaN,
+     "degenerate": true
+    },
+    "O8b": {
+     "n": 28,
+     "scale": 6.037279166203578,
+     "S": 0.046582599272146176,
+     "S_pointwise": 4.556567323287005e-15,
+     "degenerate": false
+    }
+   },
+   "edge_S_max": 0.9822061642809301,
+   "edge_S_measurable": [
+    "O6",
+    "O7",
+    "O8a",
+    "O8b",
+    "O10_sin",
+    "O10_cos",
+    "O11_slope"
+   ],
+   "edge_S_degenerate": [
+    "O11_resid"
+   ],
+   "gate_a_ops": [
+    "O6",
+    "O7",
+    "O8b"
+   ],
+   "gate_a": true
+  },
+  "F4_W60_knob31": {
+   "family": "F4",
+   "W": 60,
+   "knob": 31,
+   "knob_effective": 31.0,
+   "knob_clipped": false,
+   "retention": 0.7962611282646396,
+   "max_dev": 0.0008950569312512795,
+   "resid_acf1": 0.5251045574897935,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W60_knob61": {
+   "family": "F4",
+   "W": 60,
+   "knob": 61,
+   "knob_effective": 59.0,
+   "knob_clipped": true,
+   "retention": 0.680822471122884,
+   "max_dev": 0.0010782988172143232,
+   "resid_acf1": 0.6806217242289273,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W60_knob121": {
+   "family": "F4",
+   "W": 60,
+   "knob": 121,
+   "knob_effective": 59.0,
+   "knob_clipped": true,
+   "retention": 0.680822471122884,
+   "max_dev": 0.0010782988172143232,
+   "resid_acf1": 0.6806217242289273,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W60_knob241": {
+   "family": "F4",
+   "W": 60,
+   "knob": 241,
+   "knob_effective": 59.0,
+   "knob_clipped": true,
+   "retention": 0.680822471122884,
+   "max_dev": 0.0010782988172143232,
+   "resid_acf1": 0.6806217242289273,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W240_knob31": {
+   "family": "F4",
+   "W": 240,
+   "knob": 31,
+   "knob_effective": 31.0,
+   "knob_clipped": false,
+   "retention": 0.9308797387936744,
+   "max_dev": 0.0013170175646057042,
+   "resid_acf1": 0.5970949634441308,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W240_knob61": {
+   "family": "F4",
+   "W": 240,
+   "knob": 61,
+   "knob_effective": 61.0,
+   "knob_clipped": false,
+   "retention": 0.8732228767790032,
+   "max_dev": 0.0016010674136283662,
+   "resid_acf1": 0.7697797031463868,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W240_knob121": {
+   "family": "F4",
+   "W": 240,
+   "knob": 121,
+   "knob_effective": 121.0,
+   "knob_clipped": false,
+   "retention": 0.7738272028810916,
+   "max_dev": 0.002131584845776707,
+   "resid_acf1": 0.8658878271391985,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  },
+  "F4_W240_knob241": {
+   "family": "F4",
+   "W": 240,
+   "knob": 241,
+   "knob_effective": 239.0,
+   "knob_clipped": true,
+   "retention": 0.6316621487555724,
+   "max_dev": 0.0024660716844697554,
+   "resid_acf1": 0.9158519886712673,
+   "edge_S": {},
+   "edge_S_max": NaN,
+   "edge_S_measurable": [],
+   "edge_S_degenerate": [],
+   "gate_a_ops": [],
+   "gate_a": false
+  }
+ },
+ "gate_a_pass": [
+  "F1_W60_knob1.0",
+  "F1_W240_knob0.5",
+  "F1_W240_knob1.0",
+  "F2_W60_knob32",
+  "F2_W60_knob64",
+  "F2_W240_knob32",
+  "F2_W240_knob64",
+  "F3_W60_knob32",
+  "F3_W60_knob64",
+  "F3_W60_knob128",
+  "F3_W60_knob256",
+  "F3_W240_knob64",
+  "F3_W240_knob128",
+  "F3_W240_knob256"
+ ],
+ "skipped": [],
+ "seconds": 8.3
+}
