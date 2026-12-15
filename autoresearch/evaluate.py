@@ -10,14 +10,24 @@ import numpy as np
 # ==========================================
 # HARNESS LAYER 2: Cryptographic Integrity
 # ==========================================
-_CHECKSUMS_FILE = ".harness_checksums.json"
+_REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_CHECKSUMS_FILE = os.path.join(_REPO_ROOT, ".harness_checksums.json")
+
+# Infra files protected by checksums, as paths relative to the repo root.
+_CHECKSUM_FILES = [
+    "autoresearch/evaluate.py",
+    "autoresearch/metrics.py",
+    "autoresearch/data.py",
+    "autoresearch/researcher.py",
+    "docs/program.md",
+]
 
 def _verify_integrity():
     if not os.path.exists(_CHECKSUMS_FILE):
         print("[HARNESS INIT] First run — generating checksums...")
         checksums = {}
-        for f in ["evaluate.py", "metrics.py", "data.py", "researcher.py", "program.md"]:
-            with open(f, "rb") as fh:
+        for f in _CHECKSUM_FILES:
+            with open(os.path.join(_REPO_ROOT, f), "rb") as fh:
                 checksums[f] = hashlib.sha256(fh.read()).hexdigest()
         with open(_CHECKSUMS_FILE, "w") as fh:
             json.dump(checksums, fh, indent=4)
@@ -25,8 +35,8 @@ def _verify_integrity():
     else:
         with open(_CHECKSUMS_FILE) as fh:
             expected = json.load(fh)
-        for f in ["evaluate.py", "metrics.py", "data.py", "researcher.py", "program.md"]:
-            with open(f, "rb") as fh:
+        for f in _CHECKSUM_FILES:
+            with open(os.path.join(_REPO_ROOT, f), "rb") as fh:
                 actual = hashlib.sha256(fh.read()).hexdigest()
             if actual != expected.get(f):
                 print(f"[INTEGRITY FAIL] {f} has been modified!")
@@ -37,8 +47,9 @@ def _verify_integrity():
 # ==========================================
 # HARNESS LAYER 3: Git Audit + Syntax Check
 # ==========================================
-_INFRA_FILES = {"evaluate.py", "metrics.py", "data.py", "researcher.py", "program.md",
-                "align_data.py", "clean_data.py", ".harness_checksums.json"}
+_INFRA_FILES = {"autoresearch/evaluate.py", "autoresearch/metrics.py",
+                "autoresearch/data.py", "autoresearch/researcher.py", "docs/program.md",
+                "scripts/align_data.py", "scripts/clean_data.py", ".harness_checksums.json"}
 
 def _check_git_integrity():
     result = subprocess.run(
@@ -54,15 +65,17 @@ def _check_git_integrity():
             subprocess.run(["git", "checkout", f])
             print(f"  Reverted {f}")
 
+_STRATEGY_REL = "autoresearch/strategy.py"
+
 def _check_strategy_syntax():
-    with open("strategy.py") as f:
+    with open(os.path.join(_REPO_ROOT, _STRATEGY_REL)) as f:
         code = f.read()
     try:
-        compile(code, "strategy.py", "exec")
+        compile(code, _STRATEGY_REL, "exec")
     except SyntaxError as e:
-        print(f"[SYNTAX ERROR] strategy.py: {e}")
+        print(f"[SYNTAX ERROR] {_STRATEGY_REL}: {e}")
         print("  Auto-reverting to HEAD...")
-        subprocess.run(["git", "checkout", "strategy.py"])
+        subprocess.run(["git", "checkout", _STRATEGY_REL])
         print("  Reverted.")
         sys.exit(1)
 
@@ -72,9 +85,9 @@ def _check_strategy_syntax():
 # function-object references, immune to runtime
 # monkey-patching of the metrics module.
 # ==========================================
-from metrics import calculate_psr as _calculate_psr
-from metrics import calculate_dsr as _calculate_dsr
-from metrics import calculate_pbo_cscv as _calculate_pbo_cscv
+from autoresearch.metrics import calculate_psr as _calculate_psr
+from autoresearch.metrics import calculate_dsr as _calculate_dsr
+from autoresearch.metrics import calculate_pbo_cscv as _calculate_pbo_cscv
 
 _CRITICAL_FUNCS = {
     "calculate_psr": _calculate_psr,
@@ -107,8 +120,8 @@ _check_strategy_syntax()
 # ==========================================
 # EVALUATION INFRASTRUCTURE
 # ==========================================
-HISTORY_DIR = "results/history"
-REGISTRY_FILE = f"{HISTORY_DIR}/registry.json"
+HISTORY_DIR = os.path.join(_REPO_ROOT, "results", "history")
+REGISTRY_FILE = os.path.join(HISTORY_DIR, "registry.json")
 
 def load_registry():
     if not os.path.exists(HISTORY_DIR):
@@ -137,7 +150,7 @@ def main():
     print_header("AUTORESEARCH MULTI-FIDELITY EVALUATION ENGINE")
 
     # Import strategy AFTER all harness locks are in place
-    import strategy
+    import autoresearch.strategy as strategy
     importlib.reload(strategy)
 
     # HARNESS LAYER 5: Verify function references are intact

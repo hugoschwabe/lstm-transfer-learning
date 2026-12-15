@@ -1,6 +1,9 @@
 #!/bin/bash
 set -euo pipefail
 
+# Always operate from the repository root (this script lives in infra/).
+cd "$(dirname "$0")/.."
+
 echo "========================================="
 echo "  HARNESS LOCKDOWN - setup_harness.sh"
 echo "========================================="
@@ -10,7 +13,7 @@ echo "[1/4] Generating cryptographic checksums..."
 python3 -c "
 import hashlib, json
 checksums = {}
-for f in ['evaluate.py', 'metrics.py', 'data.py', 'researcher.py', 'program.md']:
+for f in ['autoresearch/evaluate.py', 'autoresearch/metrics.py', 'autoresearch/data.py', 'autoresearch/researcher.py', 'docs/program.md']:
     with open(f, 'rb') as fh:
         checksums[f] = hashlib.sha256(fh.read()).hexdigest()
 with open('.harness_checksums.json', 'w') as fh:
@@ -23,7 +26,7 @@ echo "  -> .harness_checksums.json written"
 
 # 2. Lock all infrastructure files read-only
 echo "[2/4] Locking infrastructure files read-only..."
-chmod 444 evaluate.py metrics.py data.py researcher.py program.md .harness_checksums.json
+chmod 444 autoresearch/evaluate.py autoresearch/metrics.py autoresearch/data.py autoresearch/researcher.py docs/program.md .harness_checksums.json
 echo "  -> evaluate.py, metrics.py, data.py, researcher.py, program.md, .harness_checksums.json: 444 (read-only)"
 
 # 3. Ensure writable directories exist
@@ -34,17 +37,17 @@ echo "  -> results/, results/history/, results/logs/, results/models/: 755 (writ
 
 # 4. strategy.py remains writable
 echo "[4/4] strategy.py remains writable..."
-chmod 644 strategy.py
-echo "  -> strategy.py: 644 (writable)"
+chmod 644 autoresearch/strategy.py
+echo "  -> autoresearch/strategy.py: 644 (writable)"
 
 echo ""
 echo "========================================="
 echo "  HARNESS LOCKED"
 echo "========================================="
 echo ""
-echo "  Only strategy.py is writable."
+echo "  Only autoresearch/strategy.py is writable."
 echo "  Infrastructure files are integrity-protected."
 echo ""
 echo "  To unlock (e.g., for upgrades):"
-echo "    chmod 644 evaluate.py metrics.py data.py researcher.py program.md .harness_checksums.json"
+echo "    chmod 644 autoresearch/evaluate.py autoresearch/metrics.py autoresearch/data.py autoresearch/researcher.py docs/program.md .harness_checksums.json"
 echo "========================================="

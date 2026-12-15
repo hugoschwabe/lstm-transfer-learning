@@ -1,7 +1,10 @@
 #!/bin/bash
 # AUTORESEARCH UNSUPERVISED LOOP
-# Calls researcher.py (LLM agent) with timeout, then evaluate.py is called internally.
+# Calls researcher.py (LLM agent) with timeout; evaluate.py is invoked internally.
 set -euo pipefail
+
+# Always operate from the repository root (this script lives in infra/).
+cd "$(dirname "$0")/.."
 
 # Must exceed EVAL_TIMEOUT + LLM overhead (EVAL_TIMEOUT=14400 by default)
 MAX_RUNTIME=${MAX_RUNTIME:-18000}
@@ -22,12 +25,12 @@ while true; do
 
     START_TS=$(date +%s)
 
-    if timeout "${MAX_RUNTIME}" python researcher.py; then
+    if timeout "${MAX_RUNTIME}" python -m autoresearch.researcher; then
         EXIT_CODE=$?
-        echo "[LOOP] researcher.py OK (exit ${EXIT_CODE})"
+        echo "[LOOP] researcher OK (exit ${EXIT_CODE})"
     else
         EXIT_CODE=$?
-        echo "[LOOP] researcher.py exit ${EXIT_CODE} (timeout or error)"
+        echo "[LOOP] researcher exit ${EXIT_CODE} (timeout or error)"
     fi
 
     END_TS=$(date +%s)
@@ -35,10 +38,10 @@ while true; do
 
     echo "${ITERATION}: $(date -u +%Y-%m-%dT%H:%M:%SZ): duration=${DURATION}s exit=${EXIT_CODE}" >> results/loop_log.txt
 
-    # Auto-commit any uncommitted changes (researcher.py handles its own commit,
+    # Auto-commit any uncommitted changes (researcher handles its own commit,
     # but this catches edge cases)
-    if ! git diff --quiet strategy.py knowledge_base.md 2>/dev/null; then
-        git add strategy.py knowledge_base.md
+    if ! git diff --quiet autoresearch/strategy.py results/knowledge_base.md 2>/dev/null; then
+        git add autoresearch/strategy.py results/knowledge_base.md
         git commit -m "autoresearch: iteration ${ITERATION} (exit ${EXIT_CODE}, ${DURATION}s)" --allow-empty
         echo "[LOOP] Committed changes"
     fi

@@ -10,7 +10,7 @@ Usage:
     python download_data.py
 """
 
-import data as data_mod
+from autoresearch import data as data_mod
 
 # Universe mirrors strategy.run_pipeline(): the leveraged source ETF, a macro
 # context ticker, and the SOXL (ICE Semiconductor Index) constituent list.

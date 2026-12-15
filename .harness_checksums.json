@@ -1,7 +1,7 @@
 {
-    "evaluate.py": "b18e2a6effbea51555cac1c8a339c06f196fd5299db54a8e7cc0ac3ed8af1223",
-    "metrics.py": "9aba4752cb2e5aaaccc7ee228e396776e852bdb9f68507a698a4f207099a886e",
-    "data.py": "24720b11829d0cbfb24125c8cb9af941473495ea66fd23669a29ed104a2bf169",
-    "researcher.py": "73aa8995eb4e38db98e3508d2b6e72f4cd8c797ef749382aed0fe24bfced5221",
-    "program.md": "b08967eac53d8d78d459a5c3936e081a55cf32c10fda91622ae6cda742611522"
+    "autoresearch/evaluate.py": "f4ccada5d2295c466d4325a8092ef8e091ad7c754372a0efb848bc83f1ff658c",
+    "autoresearch/metrics.py": "9aba4752cb2e5aaaccc7ee228e396776e852bdb9f68507a698a4f207099a886e",
+    "autoresearch/data.py": "24720b11829d0cbfb24125c8cb9af941473495ea66fd23669a29ed104a2bf169",
+    "autoresearch/researcher.py": "c9db1ab59a4492f6b8196727c748b3001c73d3495ec5cd50daa5587b91365507",
+    "docs/program.md": "b08967eac53d8d78d459a5c3936e081a55cf32c10fda91622ae6cda742611522"
 }

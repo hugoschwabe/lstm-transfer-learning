@@ -33,7 +33,7 @@ timestamp_log = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 if not isinstance(sys.stdout, Logger):
     sys.stdout = Logger(f"results/logs/strategy_{timestamp_log}.log")
 
-import data as data_mod
+from autoresearch import data as data_mod
 
 # ==========================================
 #      GLOBAL SEED FOR REPRODUCIBILITY

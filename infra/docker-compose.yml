@@ -1,16 +1,18 @@
 services:
   autoresearch:
-    build: .
+    build:
+      context: ..
+      dockerfile: infra/Dockerfile
     container_name: autoresearch-runner
     volumes:
       # Cached market data (persistent, read-only safe)
-      - ./data:/app/data
+      - ../data:/app/data
       # Results registry, logs, models (persistent, writable)
-      - ./results:/app/results
+      - ../results:/app/results
       # strategy.py is the ONLY file the agent modifies
-      - ./strategy.py:/app/strategy.py
+      - ../autoresearch/strategy.py:/app/autoresearch/strategy.py
       # knowledge_base.md written by researcher.py between iterations
-      - ./results/knowledge_base.md:/app/results/knowledge_base.md
+      - ../results/knowledge_base.md:/app/results/knowledge_base.md
     environment:
       - MAX_RUNTIME=${MAX_RUNTIME:-14400}
       - TIINGO_API_KEY=${TIINGO_API_KEY}
@@ -21,6 +23,6 @@ services:
       - EVAL_TIMEOUT=${EVAL_TIMEOUT:-14400}
       - MAX_RUNTIME=${MAX_RUNTIME:-18000}
     env_file:
-      - .env
+      - ../.env
     network_mode: host
     restart: unless-stopped

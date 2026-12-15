@@ -1,7 +1,12 @@
+import os
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
 import pandas as pd
 import numpy as np
-import data as data_mod
-from strategy import get_high_beta_targets
+from autoresearch import data as data_mod
+from autoresearch.strategy import get_high_beta_targets
 
 def calculate_best_hindsight(component_returns: pd.DataFrame, soxl_returns: pd.Series, top_x: int = 5) -> pd.Series:
     """

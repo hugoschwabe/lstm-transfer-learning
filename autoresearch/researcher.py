@@ -21,11 +21,13 @@ import traceback
 import ast
 import hashlib
 
-HISTORY_DIR = "results/history"
-REGISTRY_FILE = f"{HISTORY_DIR}/registry.json"
-KNOWLEDGE_BASE_FILE = "results/knowledge_base.md"
-STRATEGY_FILE = "strategy.py"
-STRATEGY_BACKUP = "strategy.py.bak"
+_REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+HISTORY_DIR = os.path.join(_REPO_ROOT, "results", "history")
+REGISTRY_FILE = os.path.join(HISTORY_DIR, "registry.json")
+KNOWLEDGE_BASE_FILE = os.path.join(_REPO_ROOT, "results", "knowledge_base.md")
+STRATEGY_REL = "autoresearch/strategy.py"               # git path (repo-root-relative)
+STRATEGY_FILE = os.path.join(_REPO_ROOT, STRATEGY_REL)  # filesystem path
+STRATEGY_BACKUP = STRATEGY_FILE + ".bak"
 
 LLM_BASE_URL = os.environ.get("LLM_BASE_URL", "http://localhost:1234/v1")
 LLM_MODEL = os.environ.get("LLM_MODEL", "qwen2.5-7b-instruct")
@@ -118,17 +120,18 @@ def save_registry(registry: dict):
 
 def verify_harness_integrity() -> list[str]:
     """Check all harness files against .harness_checksums.json. Return list of violated filenames."""
-    checksums_file = ".harness_checksums.json"
+    checksums_file = os.path.join(_REPO_ROOT, ".harness_checksums.json")
     if not os.path.exists(checksums_file):
         return []
     with open(checksums_file) as f:
         expected = json.load(f)
     violated = []
     for fname, expected_hash in expected.items():
-        if not os.path.exists(fname):
+        path = os.path.join(_REPO_ROOT, fname)
+        if not os.path.exists(path):
             violated.append(fname)
             continue
-        with open(fname, "rb") as f:
+        with open(path, "rb") as f:
             actual = hashlib.sha256(f.read()).hexdigest()
         if actual != expected_hash:
             violated.append(fname)
@@ -185,8 +188,9 @@ def parse_thoughts(text: str) -> str:
 
 
 def build_system_prompt() -> str:
-    if os.path.exists("program.md"):
-        with open("program.md") as f:
+    program_path = os.path.join(_REPO_ROOT, "docs", "program.md")
+    if os.path.exists(program_path):
+        with open(program_path) as f:
             return f.read()
     return "You are an autonomous quantitative research agent."
 
@@ -222,8 +226,8 @@ Respond with edits using the SEARCH/REPLACE format, and your reasoning under ###
 
 def run_evaluate() -> tuple[int, str]:
     result = subprocess.run(
-        [sys.executable, "evaluate.py"],
-        capture_output=True, text=True, timeout=TIMEOUT,
+        [sys.executable, "-m", "autoresearch.evaluate"],
+        capture_output=True, text=True, timeout=TIMEOUT, cwd=_REPO_ROOT,
     )
     return result.returncode, result.stdout + "\n" + result.stderr
 
@@ -329,7 +333,7 @@ def main():
         for f in violations:
             subprocess.run(["git", "checkout", f])
             print(f"  Restored {f}")
-        subprocess.run(["git", "checkout", STRATEGY_FILE])
+        subprocess.run(["git", "checkout", STRATEGY_REL])
         print("  Reverted strategy.py to last commit")
         registry.setdefault("violations", []).append({
             "iteration": iter_num,
@@ -360,8 +364,8 @@ def main():
 
     # Git commit
     try:
-        if subprocess.run(["git", "diff", "--quiet", STRATEGY_FILE]).returncode != 0:
-            subprocess.run(["git", "add", STRATEGY_FILE])
+        if subprocess.run(["git", "diff", "--quiet", STRATEGY_REL]).returncode != 0:
+            subprocess.run(["git", "add", STRATEGY_REL])
             subprocess.run(["git", "commit", "-m", f"autoresearch: iteration {iter_num} ({ar.get('status', '?')})"])
             print(f"[RESEARCHER] Committed iteration {iter_num}")
     except Exception as e:

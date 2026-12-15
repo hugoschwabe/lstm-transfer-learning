@@ -6,7 +6,7 @@ An LSTM trains on a liquid 3x leveraged semiconductor ETF (SOXL) to learn direct
 
 The model outputs a **continuous weight** (-1 to +1, long/short) every 5 minutes. A differentiable Sharpe loss function optimizes for risk-adjusted returns while penalizing turnover.
 
-Originally a single-run backtest (`python strategy.py`). Now wrapped in an **autonomous research agent framework** that iteratively improves the architecture.
+Originally a single-run backtest (`python -m autoresearch.strategy`). Now wrapped in an **autonomous research agent framework** that iteratively improves the architecture.
 
 ## The Meta-Problem: Why a Single Backtest Is Not Enough
 
@@ -20,7 +20,7 @@ A single run is a point estimate — it tells you nothing about seed sensitivity
 
 ## The Multi-Fidelity Gauntlet
 
-`evaluate.py` runs the full strategy across 10 random seeds in 3 escalating phases:
+`autoresearch/evaluate.py` runs the full strategy across 10 random seeds in 3 escalating phases:
 
 **Phase 1 — Low-Fidelity (1 seed)**
 - Evaluates using the **Probabilistic Sharpe Ratio (PSR)**, which penalizes negative skewness and high kurtosis
@@ -66,41 +66,40 @@ pip install -r requirements.txt
 cp .env.example .env   # then edit .env with your own keys
 
 # Download and cache the market data (once)
-python download_data.py
+python -m autoresearch.fetch_data
 
 # Run once — bypasses harness, just tests the strategy
-python strategy.py
+python -m autoresearch.strategy
 
 # Run the full 3-phase evaluation
-python evaluate.py
+python -m autoresearch.evaluate
 ```
 
 ### Data
-Market data is **not** shipped with this repository (redistributing provider data violates their terms of service). Run `python download_data.py` once to fetch and cache the 1-minute bars into `data/alpaca/*.csv` using your own keys. Subsequent runs use the cache — no API calls needed after the initial download. The `data/` directory is git-ignored.
+Market data is **not** shipped with this repository (redistributing provider data violates their terms of service). Run `python -m autoresearch.fetch_data` once to fetch and cache the 1-minute bars into `data/alpaca/*.csv` using your own keys. Subsequent runs use the cache — no API calls needed after the initial download. The `data/` directory is git-ignored.
 
 ### Running the Autonomous Loop
 
 The system is designed for a **split-brain** workflow:
 
 ```
-┌────────────────────┐     ┌─────────────────────┐
-│  Opencode (you)     │     │  Docker container    │
-│                     │     │                      │
-│  Edit strategy.py   │     │  while true:         │
-│  Review results     │     │    python evaluate.py│
-│  Analyze feedback   │     │    git commit        │
-│                     │     │    sleep 3           │
-└────────┬───────────┘     └─────────┬────────────┘
-         │                          │
-         └──────────strategy.py─────┘
-              (mounted volume)
+┌──────────────────────┐   ┌────────────────────────────┐
+│  You (opencode)      │   │  Docker container          │
+│                      │   │                            │
+│  Edit strategy.py    │   │  while true:               │
+│  Review results      │   │    python -m               │
+│  Analyze feedback    │   │      autoresearch.evaluate  │
+│                      │   │    git commit; sleep 3      │
+└─────────┬────────────┘   └──────────┬─────────────────┘
+          │                           │
+          └──── autoresearch/strategy.py (mounted volume)
 ```
 
 1. Start the Docker loop:
    ```bash
-   docker compose up -d
+   docker compose -f infra/docker-compose.yml up -d
    ```
-   It runs `evaluate.py` in a loop, committing each strategy.py change.
+   It runs `autoresearch.evaluate` in a loop, committing each strategy.py change.
 
 2. Check results:
    ```bash
@@ -122,22 +121,35 @@ The system is designed for a **split-brain** workflow:
 
 ### Stopping the Loop
 ```bash
-docker compose down
+docker compose -f infra/docker-compose.yml down
 ```
 
 ## File Reference
 
 | File | Role | Writable by Agent |
 |------|------|-------------------|
-| `strategy.py` | Model architecture, feature engineering, simulation | **Yes** |
-| `evaluate.py` | 3-phase gauntlet + security harness | **No** (chmod 444 + SHA256) |
-| `metrics.py` | PSR, DSR, PBO, CSCV calculations | **No** |
-| `data.py` | Data fetching and preprocessing | **No** |
-| `researcher.py` | Autonomous LLM orchestration | **No** (chmod 444 + SHA256) |
-| `program.md` | Agent instruction manual | **No** (chmod 444 + SHA256) |
+| `autoresearch/strategy.py` | Model architecture, feature engineering, simulation | **Yes** |
+| `autoresearch/evaluate.py` | 3-phase gauntlet + security harness | **No** (chmod 444 + SHA256) |
+| `autoresearch/metrics.py` | PSR, DSR, PBO, CSCV calculations | **No** |
+| `autoresearch/data.py` | Data fetching and preprocessing | **No** |
+| `autoresearch/researcher.py` | Autonomous LLM orchestration | **No** (chmod 444 + SHA256) |
+| `docs/program.md` | Agent instruction manual | **No** (chmod 444 + SHA256) |
 | `results/` | Registry, logs, models | Writable (persistent) |
-| `Dockerfile` | Container build | No |
-| `run_loop.sh` | Unsupervised loop entrypoint | No |
+| `infra/Dockerfile` | Container build | No |
+| `infra/run_loop.sh` | Unsupervised loop entrypoint | No |
+
+## Repository Structure
+
+```
+autoresearch/    core pipeline + integrity harness (run with `python -m autoresearch.*`)
+scripts/         one-off analysis utilities (align_data, clean_data, compare_targets)
+labs/            self-contained experiment packages (curve2curve_lab, price_curve_lab)
+docs/            long-form prose (overview.md, strategy.md, program.md)
+notebooks/       strategy.ipynb
+infra/           Dockerfile, docker-compose.yml, run_loop.sh, setup_harness.sh
+data/            fetched market data (git-ignored)
+results/         registry, logs, models (git-ignored)
+```
 
 ## Architecture Summary
 
@@ -167,9 +179,9 @@ metrics.py (immutable math)
 ## Unlocking the Harness (for upgrades)
 
 ```bash
-chmod 644 evaluate.py metrics.py data.py researcher.py program.md .harness_checksums.json
+chmod 644 autoresearch/evaluate.py autoresearch/metrics.py autoresearch/data.py autoresearch/researcher.py docs/program.md .harness_checksums.json
 # Make changes, then re-lock:
-./setup_harness.sh
+./infra/setup_harness.sh
 ```
 
 ## License
